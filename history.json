@@ -299,6 +299,48 @@
     "l_tuna_sandwich",
     "f_goan_curry"
    ]
+  ],
+  "2026-11-30": [
+   [
+    "b_porridge_apple",
+    "l_prawn_rice",
+    "p_bibimbap",
+    "n_protein_shake"
+   ],
+   [
+    "b_yog_berry",
+    "l_prawn_rice",
+    "s_miso_greens",
+    "n_yoghurt_pot"
+   ],
+   [
+    "b_pb_berry",
+    "l_prawn_rice",
+    "p_tofu_saag",
+    "n_protein_shake"
+   ],
+   [
+    "b_porridge_pb",
+    "l_smoked_salmon_lentil",
+    "s_zaatar_sweet_potato",
+    "n_cheddar_oatcakes"
+   ],
+   [
+    "b_yog_tahini",
+    "l_smoked_salmon_lentil",
+    "f_spicy_ramen",
+    "n_protein_shake"
+   ],
+   [
+    "b_ss_turkish",
+    "l_smoked_salmon_lentil",
+    "s_gochujang_broccoli"
+   ],
+   [
+    "b_ss_rye",
+    "l_tuna_sandwich",
+    "f_chraimeh"
+   ]
   ]
  },
  "ahead": {
@@ -319,6 +361,9 @@
   },
   "2026-11-30": {
    "A": "l_prawn_rice"
+  },
+  "2026-12-07": {
+   "A": "l_tuna_bean"
   }
  }
 }
