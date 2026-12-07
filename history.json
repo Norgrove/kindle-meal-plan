@@ -341,6 +341,49 @@
     "l_tuna_sandwich",
     "f_chraimeh"
    ]
+  ],
+  "2026-12-07": [
+   [
+    "b_yog_apple",
+    "l_tuna_bean",
+    "p_tofu_tikka_chana",
+    "n_protein_shake"
+   ],
+   [
+    "b_pb_banana",
+    "l_tuna_bean",
+    "s_tikka_raita",
+    "n_yoghurt_pot"
+   ],
+   [
+    "b_porridge_apple",
+    "l_tuna_bean",
+    "s_harissa_couscous",
+    "n_protein_shake"
+   ],
+   [
+    "b_yog_tahini",
+    "l_zaatar_tofu",
+    "f_puttanesca",
+    "n_cheddar_oatcakes"
+   ],
+   [
+    "b_pb_chilli",
+    "l_zaatar_tofu",
+    "f_jjigae",
+    "n_protein_shake"
+   ],
+   [
+    "b_ss_omelette",
+    "l_zaatar_tofu",
+    "s_miso_aubergine",
+    "n_kefir"
+   ],
+   [
+    "b_ss_scramble",
+    "l_tuna_sandwich",
+    "p_med_traybake"
+   ]
   ]
  },
  "ahead": {
@@ -364,6 +407,9 @@
   },
   "2026-12-07": {
    "A": "l_tuna_bean"
+  },
+  "2026-12-14": {
+   "A": "l_gochujang_soba"
   }
  }
 }
