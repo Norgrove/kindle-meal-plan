@@ -428,6 +428,50 @@
     "l_tuna_sandwich",
     "p_tempeh_katsu"
    ]
+  ],
+  "2026-12-21": [
+   [
+    "b_porridge_apple",
+    "l_mackerel_lentil",
+    "f_spicy_ramen",
+    "n_protein_shake"
+   ],
+   [
+    "b_yog_berry",
+    "l_mackerel_lentil",
+    "s_miso_greens",
+    "n_yoghurt_pot"
+   ],
+   [
+    "b_pb_chilli",
+    "l_mackerel_lentil",
+    "f_prawn_pasta",
+    "n_protein_shake"
+   ],
+   [
+    "b_porridge_pb",
+    "l_miso_tofu_rice",
+    "p_tarka_dal",
+    "n_roasted_chickpeas",
+    "n_cheddar_oatcakes"
+   ],
+   [
+    "b_yog_tahini",
+    "l_miso_tofu_rice",
+    "s_kerala_curry",
+    "n_protein_shake"
+   ],
+   [
+    "b_ss_omelette",
+    "l_miso_tofu_rice",
+    "s_gochujang_broccoli",
+    "n_kefir"
+   ],
+   [
+    "b_ss_scramble",
+    "l_tuna_sandwich",
+    "p_zaatar_seitan"
+   ]
   ]
  },
  "ahead": {
@@ -457,6 +501,9 @@
   },
   "2026-12-21": {
    "A": "l_mackerel_lentil"
+  },
+  "2026-12-28": {
+   "A": "l_prawn_rice"
   }
  }
 }
